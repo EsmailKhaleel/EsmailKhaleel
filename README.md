@@ -1,6 +1,6 @@
 # Hi, I'm Esmail Khaleel 👋  
 
-A passionate **Front-End Developer** skilled in **JavaScript (ES6+), React.js, Next.js, Node.js, Express.js, and MongoDB**.  
+A **Front-End Developer** skilled in **JavaScript (ES6+), React.js, Next.js, Node.js, Express.js, and MongoDB**.  
 I build responsive, adaptive, and user-friendly web & mobile applications with clean code, modern UI, and optimized performance.  
 
 💬 Ask me about: React, Next.js, REST APIs, MERN stack  
@@ -97,15 +97,15 @@ Collision detection, scoring, sound effects, mobile controls.
 ## 📊 GitHub Stats  
 
 
-![Esmail's GitHub stats](https://github-readme-stats.vercel.app/api?username=EsmailKhaleel&show_icons=true&theme=tokyo-night)  
+![Esmail's GitHub stats](https://github-readme-stats.vercel.app/api?username=EsmailKhaleel&show_icons=true&theme=radical)  
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=EsmailKhaleel&layout=compact&theme=tokyo-night)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=EsmailKhaleel&layout=compact&theme=radical)  
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=EsmailKhaleel&theme=tokyo-night&hide_border=true)](https://git.io/streak-stats)  
+[![GitHub Streak](https://streak-stats.demolab.com?user=EsmailKhaleel&theme=radical&hide_border=true)](https://git.io/streak-stats)  
 
 ---
 
-![Esmail's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=EsmailKhaleel&theme=tokyo-night)
+<!-- ![Esmail's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=EsmailKhaleel&theme=tokyo-night) -->
 
 ---
 
