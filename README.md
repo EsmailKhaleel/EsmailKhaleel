@@ -97,13 +97,15 @@ Collision detection, scoring, sound effects, mobile controls.
 ## 📊 GitHub Stats  
 
 
-![Esmail's GitHub stats](https://github-readme-stats.vercel.app/api?username=EsmailKhaleel&show_icons=true&theme=radical)  
+![Esmail's GitHub stats](https://github-readme-stats.vercel.app/api?username=EsmailKhaleel&show_icons=true&theme=tokyo-night)  
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=EsmailKhaleel&layout=compact&theme=radical)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=EsmailKhaleel&layout=compact&theme=tokyo-night)  
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=EsmailKhaleel&theme=tokyo-night&hide_border=true)](https://git.io/streak-stats)  
 
 ---
 
-![Esmail's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=EsmailKhaleel&theme=radical)
+![Esmail's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=EsmailKhaleel&theme=tokyo-night)
 
 ---
 
