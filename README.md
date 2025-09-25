@@ -21,14 +21,16 @@ A passionate **Front-End Developer** building responsive and user-friendly web a
 ### 📌 Featured Projects  
 
 - 🏨 **The Wild Oasis** – MERN-stack hotel booking platform with Stripe integration  
-  🔗 [Repo](https://github.com/EsmailKhaleel/wild-oasis) | 🚀 [Live Demo](#)  
+  🔗 [Repo](https://github.com/EsmailKhaleel/hotel-dashboard-react) | 🚀 [Live Demo](#)  
+  🔗 [Repo](https://github.com/EsmailKhaleel/the-wild-oasis-website) | 🚀 [Live Demo](#)  
+  🔗 [Repo](https://github.com/EsmailKhaleel/hotel-dashboard-server) | 🚀 [Live Demo](#)  
 
 - 🛒 **E-Commerce App** – Cart, wishlist, payments, and Google authentication  
-  🔗 [Repo](https://github.com/EsmailKhaleel/ecommerce-app) | 🚀 [Live Demo](#)  
+  🔗 [Repo](https://github.com/EsmailKhaleel/ecommerce-react) | 🚀 [Live Demo](#)  
   
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=EsmailKhaleel&repo=wild-oasis&theme=radical)](https://github.com/EsmailKhaleel/wild-oasis)
+[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=EsmailKhaleel&repo=hotel-dashboard-react&theme=radical)](https://github.com/EsmailKhaleel/hotel-dashboard-react)
 
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=EsmailKhaleel&repo=ecommerce-app&theme=radical)](https://github.com/EsmailKhaleel/ecommerce-app)
+[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=EsmailKhaleel&repo=ecommerce-react&theme=radical)](https://github.com/EsmailKhaleel/ecommerce-react)
 
 ### 📊 GitHub Stats  
 
