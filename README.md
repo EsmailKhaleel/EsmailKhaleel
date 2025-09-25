@@ -101,7 +101,7 @@ Collision detection, scoring, sound effects, mobile controls.
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=EsmailKhaleel&layout=compact&theme=radical)  
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=EsmailKhaleel&theme=radical&hide_border=true)](https://git.io/streak-stats)  
+[![GitHub Streak](https://streak-stats.demolab.com?user=EsmailKhaleel&theme=radical)](https://git.io/streak-stats)
 
 ---
 
